@@ -3,7 +3,13 @@
 **A wizard-driven installer and build tool for the Belmont Labs experiment suite.**
 
 The Build Utility guides users through installing, building, and configuring every Belmont Labs application — from WoW addons dropped into the right folder to full .NET desktop apps compiled from source. One wizard, all the experiments.
-
+<table border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" valign="top"><img src="readmefiles/build_util.jpg" width="400" alt="GUI" /></td>
+    <td align="center" valign="top"><img src="readmefiles/build_util2.jpg" width="400" alt="GUI" /></td>
+    <td align="center" valign="top"><img src="readmefiles/build_util3.jpg" width="400" alt="GUI" /></td>
+  </tr>
+</table>
 ---
 
 ## What It Does
